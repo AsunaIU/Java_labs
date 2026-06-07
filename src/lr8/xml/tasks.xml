@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><tasks>
+    <task>
+        <title>Написать отчёт по ЛР8</title>
+        <description>Оформить отчёт в формате docx</description>
+        <deadline>2026-06-15</deadline>
+        <status>в работе</status>
+    </task>
+    <task>
+        <title>Изучить Apache POI</title>
+        <description>Разобраться с созданием Excel файлов</description>
+        <deadline>2026-06-10</deadline>
+        <status>выполнена</status>
+    </task>
+    <task>
+        <title>Сдать лабораторную работу</title>
+        <description>Загрузить на github и отправить преподавателю</description>
+        <deadline>2026-06-20</deadline>
+        <status>новая</status>
+    </task>
+    <task>
+        <title>Разобрать парсинг HTML</title>
+        <description>Изучить библиотеку jsoup</description>
+        <deadline>2026-06-08</deadline>
+        <status>выполнена</status>
+    </task>
+    <task>
+        <title>Подготовить презентацию</title>
+        <description>Слайды для защиты лабораторной работы</description>
+        <deadline>2026-06-25</deadline>
+        <status>новая</status>
+    </task>
+</tasks>
